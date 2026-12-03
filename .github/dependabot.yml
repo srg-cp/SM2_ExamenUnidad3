@@ -1,3 +1,4 @@
+# Dependabot: revisión semanal de dependencias pub y de acciones de GitHub
 version: 2
 updates:
   # Dependencias Dart/Flutter del pubspec.yaml
