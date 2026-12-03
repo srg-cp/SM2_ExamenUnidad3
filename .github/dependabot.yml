@@ -1,0 +1,23 @@
+version: 2
+updates:
+  # Dependencias Dart/Flutter del pubspec.yaml
+  - package-ecosystem: pub
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "08:00"
+      timezone: America/Lima
+    cooldown:
+      default-days: 7
+
+  # Acciones usadas en .github/workflows
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "08:00"
+      timezone: America/Lima
+    cooldown:
+      default-days: 7
